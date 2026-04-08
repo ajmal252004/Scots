@@ -1,0 +1,6 @@
+﻿com.scots.service.ApplicationServiceTest: tests=20 failures=0 errors=0
+com.scots.service.AuthServiceTest: tests=5 failures=0 errors=0
+com.scots.service.CompanyServiceTest: tests=14 failures=0 errors=0
+com.scots.service.DashboardServiceTest: tests=12 failures=0 errors=0
+com.scots.service.NotificationServiceTest: tests=10 failures=0 errors=0
+com.scots.service.UserServiceTest: tests=37 failures=0 errors=0

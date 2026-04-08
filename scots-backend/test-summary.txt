@@ -1,0 +1,6 @@
+﻿com.scots.service.ApplicationServiceTest: Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.715 s -- in com.scots.service.ApplicationServiceTest
+com.scots.service.AuthServiceTest: Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.170 s -- in com.scots.service.AuthServiceTest
+com.scots.service.CompanyServiceTest: Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.127 s -- in com.scots.service.CompanyServiceTest
+com.scots.service.DashboardServiceTest: Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in com.scots.service.DashboardServiceTest
+com.scots.service.NotificationServiceTest: Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 s -- in com.scots.service.NotificationServiceTest
+com.scots.service.UserServiceTest: Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.495 s -- in com.scots.service.UserServiceTest

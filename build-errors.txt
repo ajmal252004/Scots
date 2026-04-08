@@ -1,0 +1,129 @@
+﻿[33mΓ¥»[39m Building...
+[32mΓ£ö[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                   [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-FANDNRTE.js[39m  [2m | [22m[2m-[22m                       [2m | [22m[36m269.06 kB[39m[2m | [22m               [36m73.25 kB[39m
+[32mstyles-QZKJISUW.css[39m[2m | [22m[2mstyles[22m                  [2m | [22m [36m42.02 kB[39m[2m | [22m                [36m6.94 kB[39m
+[32mmain-3NGRD5GP.js[39m   [2m | [22m[2mmain[22m                    [2m | [22m  [36m1.45 kB[39m[2m | [22m              [36m603 bytes[39m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m           [2m | [22m[1m312.53 kB[22m[2m | [22m               [1m80.80 kB[22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                   [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mchunk-NZCFLZ4L.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m34.24 kB[39m[2m | [22m                [36m7.35 kB[39m
+[32mchunk-OPPCH6YQ.js[39m  [2m | [22m[2mcompanies-component[22m     [2m | [22m [36m13.02 kB[39m[2m | [22m                [36m3.63 kB[39m
+[32mchunk-2XXXKYKJ.js[39m  [2m | [22m[2musers-component[22m         [2m | [22m [36m12.26 kB[39m[2m | [22m                [36m3.45 kB[39m
+[32mchunk-VPMCEPWY.js[39m  [2m | [22m[2mdashboard-component[22m     [2m | [22m [36m10.77 kB[39m[2m | [22m                [36m3.11 kB[39m
+[32mchunk-KZZUJD6E.js[39m  [2m | [22m[2mcompany-detail-component[22m[2m | [22m  [36m8.94 kB[39m[2m | [22m                [36m2.76 kB[39m
+[32mchunk-HDRNG6RS.js[39m  [2m | [22m[2mlayout-component[22m        [2m | [22m  [36m6.49 kB[39m[2m | [22m                [36m1.93 kB[39m
+[32mchunk-JTTH33QN.js[39m  [2m | [22m[2mlogin-component[22m         [2m | [22m  [36m6.25 kB[39m[2m | [22m                [36m2.08 kB[39m
+[32mchunk-VHBJZ6EW.js[39m  [2m | [22m[2mapplications-component[22m  [2m | [22m  [36m6.14 kB[39m[2m | [22m                [36m2.17 kB[39m
+[32mchunk-BTQNQ7QX.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m1.59 kB[39m[2m | [22m              [36m471 bytes[39m
+
+Application bundle generation complete. [3.592 seconds] - 2026-04-06T15:46:34.642Z
+
+node.exe : 
+[1m[33m[33mΓû▓ [43;33m
+[[43;30mWARNING[43;33m]
+[0m [1mNG8107: NG8107: 
+The left side of this 
+optional chain operation 
+does not include 'null' 
+or 'undefined' in its 
+type, therefore the '?.' 
+operator can be replaced 
+with the '.' operator. 
+Find more at https://v21.a
+ngular.dev/extended-diagno
+stics/NG8107[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (  
+  [1m[33m[33mΓ...r-co   
+ mpiler][0m:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+
+    src/app/features/compa
+nies/companies.component.t
+s:63:52:
+[37m      63 Γöé ...     
+<span 
+class="detail-value">{{ c.
+rounds?.[32mlength[37m 
+|| 0 }}</span>
+         Γò╡              
+                          
+         [32m~~~~~~[0m
+
+
+[33mΓû▓ [43;33m[[43;30m
+WARNING[43;33m][0m 
+[1mNG8107: NG8107: The 
+left side of this 
+optional chain operation 
+does not include 'null' 
+or 'undefined' in its 
+type, therefore the '?.' 
+operator can be replaced 
+with the '.' operator. 
+Find more at https://v21.a
+ngular.dev/extended-diagno
+stics/NG8107[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/compa
+nies/companies.component.t
+s:147:45:
+[37m      147 Γöé ... 
+<strong>{{ deletingCompany
+?.[32mname[37m 
+}}</strong>? All related 
+rou...
+          Γò╡             
+                    
+[32m~~~~[0m
+
+
+[33mΓû▓ [43;33m[[43;30m
+WARNING[43;33m][0m 
+[1mNG8107: NG8107: The 
+left side of this 
+optional chain operation 
+does not include 'null' 
+or 'undefined' in its 
+type, therefore the '?.' 
+operator can be replaced 
+with the '.' operator. 
+Find more at https://v21.a
+ngular.dev/extended-diagno
+stics/NG8107[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/features/users
+/users.component.ts:157:67
+:
+[37m      157 Γöé ...e 
+<strong>{{ deletingUser?.
+[32mfullName[37m 
+}}</strong>? This action 
+c...
+          Γò╡             
+                  
+[32m~~~~~~~~[0m
+
+[39m[22m
+Output location: C:\Users\ASUS\.gemini\antigravity\scratch\scots\scots-frontend\dist\scots-frontend
+

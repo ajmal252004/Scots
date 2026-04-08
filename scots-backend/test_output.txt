@@ -1,0 +1,340 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.scots:scots-backend >-----------------------
+[INFO] Building scots-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ scots-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ scots-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ scots-backend ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ scots-backend ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.5:test (default-test) @ scots-backend ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.5/surefire-junit-platform-3.5.5.pom
+Progress (1): 832 B
+Progress (1): 2.7 kB
+Progress (1): 5.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.5/surefire-junit-platform-3.5.5.pom (5.2 kB at 13 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.5/surefire-providers-3.5.5.pom
+Progress (1): 844 B
+Progress (1): 2.2 kB
+Progress (1): 2.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.5.5/surefire-providers-3.5.5.pom (2.5 kB at 38 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.5/common-java5-3.5.5.pom
+Progress (1): 839 B
+Progress (1): 2.2 kB
+Progress (1): 3.1 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.5/common-java5-3.5.5.pom (3.1 kB at 56 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom
+Progress (1): 967 B
+Progress (1): 2.5 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.pom (3.0 kB at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.5/surefire-junit-platform-3.5.5.jar
+Progress (1): 0.9/35 kB
+Progress (1): 2.3/35 kB
+Progress (1): 3.6/35 kB
+Progress (1): 5.0/35 kB
+Progress (1): 6.4/35 kB
+Progress (1): 7.7/35 kB
+Progress (1): 9.1/35 kB
+Progress (1): 10/35 kB 
+Progress (1): 12/35 kB
+Progress (1): 12/35 kB
+Progress (1): 14/35 kB
+Progress (1): 15/35 kB
+Progress (1): 16/35 kB
+Progress (1): 18/35 kB
+Progress (1): 19/35 kB
+Progress (1): 21/35 kB
+Progress (1): 22/35 kB
+Progress (1): 23/35 kB
+Progress (1): 25/35 kB
+Progress (1): 26/35 kB
+Progress (1): 27/35 kB
+Progress (1): 29/35 kB
+Progress (1): 30/35 kB
+Progress (1): 31/35 kB
+Progress (1): 33/35 kB
+Progress (1): 34/35 kB
+Progress (1): 35 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit-platform/3.5.5/surefire-junit-platform-3.5.5.jar (35 kB at 591 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.5/common-java5-3.5.5.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar
+Progress (1): 0.9/208 kB
+Progress (1): 2.3/208 kB
+Progress (1): 6.5/208 kB
+Progress (1): 11/208 kB 
+Progress (1): 12/208 kB
+Progress (1): 17/208 kB
+Progress (1): 21/208 kB
+Progress (1): 25/208 kB
+Progress (1): 29/208 kB
+Progress (1): 33/208 kB
+Progress (1): 37/208 kB
+Progress (1): 41/208 kB
+Progress (1): 46/208 kB
+Progress (1): 50/208 kB
+Progress (1): 54/208 kB
+Progress (1): 58/208 kB
+Progress (1): 63/208 kB
+Progress (1): 65/208 kB
+Progress (1): 69/208 kB
+Progress (1): 74/208 kB
+Progress (1): 78/208 kB
+Progress (1): 82/208 kB
+Progress (1): 86/208 kB
+Progress (1): 91/208 kB
+Progress (1): 95/208 kB
+Progress (1): 99/208 kB
+Progress (1): 103/208 kB
+Progress (1): 108/208 kB
+Progress (1): 112/208 kB
+Progress (1): 116/208 kB
+Progress (1): 120/208 kB
+Progress (1): 124/208 kB
+Progress (1): 129/208 kB
+Progress (1): 133/208 kB
+Progress (1): 137/208 kB
+Progress (1): 141/208 kB
+Progress (1): 146/208 kB
+Progress (1): 150/208 kB
+Progress (1): 154/208 kB
+Progress (1): 158/208 kB
+Progress (1): 162/208 kB
+Progress (1): 167/208 kB
+Progress (1): 183/208 kB
+Progress (1): 196/208 kB
+Progress (1): 208 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/1.12.2/junit-platform-launcher-1.12.2.jar (208 kB at 1.3 MB/s)
+Progress (1): 0.9/18 kB
+Progress (1): 2.3/18 kB
+Progress (1): 3.6/18 kB
+Progress (1): 5.0/18 kB
+Progress (1): 6.4/18 kB
+Progress (1): 7.7/18 kB
+Progress (1): 9.1/18 kB
+Progress (1): 10/18 kB 
+Progress (1): 12/18 kB
+Progress (1): 13/18 kB
+Progress (1): 15/18 kB
+Progress (1): 16/18 kB
+Progress (1): 17/18 kB
+Progress (1): 18 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.5.5/common-java5-3.5.5.jar (18 kB at 99 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom
+Progress (1): 971 B
+Progress (1): 2.5 kB
+Progress (1): 3.2 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.pom (3.2 kB at 47 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar
+Progress (1): 0.9/246 kB
+Progress (1): 2.3/246 kB
+Progress (1): 3.6/246 kB
+Progress (1): 5.0/246 kB
+Progress (1): 6.4/246 kB
+Progress (1): 7.7/246 kB
+Progress (1): 9.1/246 kB
+Progress (1): 10/246 kB 
+Progress (1): 12/246 kB
+Progress (1): 13/246 kB
+Progress (1): 15/246 kB
+Progress (1): 16/246 kB
+Progress (1): 17/246 kB
+Progress (1): 18/246 kB
+Progress (1): 20/246 kB
+Progress (1): 21/246 kB
+Progress (1): 22/246 kB
+Progress (1): 24/246 kB
+Progress (1): 25/246 kB
+Progress (1): 27/246 kB
+Progress (1): 28/246 kB
+Progress (1): 29/246 kB
+Progress (1): 31/246 kB
+Progress (1): 32/246 kB
+Progress (1): 36/246 kB
+Progress (1): 41/246 kB
+Progress (1): 45/246 kB
+Progress (1): 49/246 kB
+Progress (1): 53/246 kB
+Progress (1): 57/246 kB
+Progress (1): 62/246 kB
+Progress (1): 66/246 kB
+Progress (1): 70/246 kB
+Progress (1): 74/246 kB
+Progress (1): 79/246 kB
+Progress (1): 83/246 kB
+Progress (1): 87/246 kB
+Progress (1): 91/246 kB
+Progress (1): 96/246 kB
+Progress (1): 100/246 kB
+Progress (1): 104/246 kB
+Progress (1): 108/246 kB
+Progress (1): 112/246 kB
+Progress (1): 117/246 kB
+Progress (1): 121/246 kB
+Progress (1): 125/246 kB
+Progress (1): 129/246 kB
+Progress (1): 134/246 kB
+Progress (1): 138/246 kB
+Progress (1): 142/246 kB
+Progress (1): 146/246 kB
+Progress (1): 147/246 kB
+Progress (1): 151/246 kB
+Progress (1): 155/246 kB
+Progress (1): 159/246 kB
+Progress (1): 164/246 kB
+Progress (1): 168/246 kB
+Progress (1): 172/246 kB
+Progress (1): 176/246 kB
+Progress (1): 181/246 kB
+Progress (1): 185/246 kB
+Progress (1): 189/246 kB
+Progress (1): 193/246 kB
+Progress (1): 197/246 kB
+Progress (1): 214/246 kB
+Progress (1): 230/246 kB
+Progress (1): 246 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-launcher/6.0.3/junit-platform-launcher-6.0.3.jar (246 kB at 1.1 MB/s)
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.scots.service.ApplicationServiceTest
+[INFO] Running Create Application Tests
+.\mvnw.cmd : Mockito is 
+currently self-attaching 
+to enable the 
+inline-mock-maker. This 
+will no longer work in 
+future releases of the 
+JDK. Please add Mockito 
+as an agent to your build 
+as described in Mockito's 
+documentation: https://jav
+adoc.io/doc/org.mockito/mo
+ckito-core/latest/org.mock
+ito/org/mockito/Mockito.ht
+ml#0.3
+At line:1 char:1
++ .\mvnw.cmd test "-Dtest=
+com.scots.service.Applicat
+ionServiceTest,com. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (M  
+  ockito is curr...ocki   
+ to.html#0.3:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+WARNING: A Java agent has 
+been loaded dynamically (C
+:\Users\ASUS\.m2\repositor
+y\net\bytebuddy\byte-buddy
+-agent\1.17.8\byte-buddy-a
+gent-1.17.8.jar)
+WARNING: If a 
+serviceability tool is in 
+use, please run with -XX:+
+EnableDynamicAgentLoading 
+to hide this warning
+WARNING: If a 
+serviceability tool is 
+not in use, please run 
+with -Djdk.instrument.trac
+eUsage for more 
+information
+WARNING: Dynamic loading 
+of agents will be 
+disallowed by default in 
+a future release
+Java HotSpot(TM) 64-Bit 
+Server VM warning: 
+Sharing is only supported 
+for boot loader classes 
+because bootstrap 
+classpath has been 
+appended
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.568 s -- in Create Application Tests
+[INFO] Running Query Application Tests
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.091 s -- in Query Application Tests
+[INFO] Running Update Application Tests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in Update Application Tests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.715 s -- in com.scots.service.ApplicationServiceTest
+[INFO] Running com.scots.service.AuthServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.170 s -- in com.scots.service.AuthServiceTest
+[INFO] Running com.scots.service.CompanyServiceTest
+[INFO] Running Query Company Tests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.069 s -- in Query Company Tests
+[INFO] Running Round Management Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in Round Management Tests
+[INFO] Running Update and Delete Company Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in Update and Delete Company Tests
+[INFO] Running Create Company Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in Create Company Tests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.127 s -- in com.scots.service.CompanyServiceTest
+[INFO] Running com.scots.service.DashboardServiceTest
+[INFO] Running Principal Dashboard Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.084 s -- in Principal Dashboard Tests
+[INFO] Running Student Dashboard Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in Student Dashboard Tests
+[INFO] Running Faculty Dashboard Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in Faculty Dashboard Tests
+[INFO] Running HOD Dashboard Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.014 s -- in HOD Dashboard Tests
+[INFO] Running Placement Officer Dashboard Tests
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in Placement Officer Dashboard Tests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in com.scots.service.DashboardServiceTest
+[INFO] Running com.scots.service.NotificationServiceTest
+[INFO] Running Mark as Read Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in Mark as Read Tests
+[INFO] Running Notification Creation Tests
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in Notification Creation Tests
+[INFO] Running Notification Retrieval Tests
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in Notification Retrieval Tests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.132 s -- in com.scots.service.NotificationServiceTest
+[INFO] Running com.scots.service.UserServiceTest
+[INFO] Running Creation Permission Tests
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.072 s -- in Creation Permission Tests
+[INFO] Running User CRUD Tests
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in User CRUD Tests
+[INFO] Running Update User Tests
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in Update User Tests
+[INFO] Running Query User Tests
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.024 s -- in Query User Tests
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.142 s -- in com.scots.service.UserServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 92, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.285 s
+[INFO] Finished at: 2026-04-07T01:12:44+05:30
+[INFO] ------------------------------------------------------------------------

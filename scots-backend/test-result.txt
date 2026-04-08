@@ -1,0 +1,58 @@
+﻿.\mvnw.cmd : Mockito is 
+currently self-attaching 
+to enable the 
+inline-mock-maker. This 
+will no longer work in 
+future releases of the 
+JDK. Please add Mockito 
+as an agent to your build 
+as described in Mockito's 
+documentation: https://jav
+adoc.io/doc/org.mockito/mo
+ckito-core/latest/org.mock
+ito/org/mockito/Mockito.ht
+ml#0.3
+At line:1 char:1
++ .\mvnw.cmd test "-Dtest=
+com.scots.service.UserServ
+iceTest" -q 2>&1 |  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (M  
+  ockito is curr...ocki   
+ to.html#0.3:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+WARNING: A Java agent has 
+been loaded dynamically (C
+:\Users\ASUS\.m2\repositor
+y\net\bytebuddy\byte-buddy
+-agent\1.17.8\byte-buddy-a
+gent-1.17.8.jar)
+WARNING: If a 
+serviceability tool is in 
+use, please run with -XX:+
+EnableDynamicAgentLoading 
+to hide this warning
+WARNING: If a 
+serviceability tool is 
+not in use, please run 
+with -Djdk.instrument.trac
+eUsage for more 
+information
+WARNING: Dynamic loading 
+of agents will be 
+disallowed by default in 
+a future release
+Java HotSpot(TM) 64-Bit 
+Server VM warning: 
+Sharing is only supported 
+for boot loader classes 
+because bootstrap 
+classpath has been 
+appended
